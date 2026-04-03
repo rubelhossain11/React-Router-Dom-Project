@@ -1,0 +1,26 @@
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.link{
+    display: flex;
+    gap: 20px;
+    font-weight: 700;
+    font-size: 110%;
+}
+a{
+    text-decoration: none;
+}
+h3{
+color: Red;
+font-size: 30px;
+}
+input{
+    padding: 4px 3px;
+    text-align: center;
+    border-radius: 5px;
+    border: 2px solid black;
+    font-weight: 700;
+}

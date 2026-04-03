@@ -1,0 +1,14 @@
+.footer-container{
+    text-align: center;
+    background-color: gray;
+    padding: 20px 30px;
+    margin-top: 20px;
+    
+}
+
+
+
+nav a {
+    text-decoration: none;
+    margin-left: 30px;
+}
