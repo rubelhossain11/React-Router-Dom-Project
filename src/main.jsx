@@ -3,6 +3,7 @@ import { createRoot } from "react-dom/client";
 import { createBrowserRouter, RouterProvider } from "react-router";
 import Comments from "./components/Comments/Comments.jsx";
 import Home from "./components/Home/Home.jsx";
+import PostDetails from "./components/PostDetalis/PostDetails.jsx";
 import Posts from "./components/Posts/Posts.jsx";
 import Root from "./components/Root/Root.jsx";
 import UserDetails from "./components/UserDetails/UserDetails.jsx";
@@ -46,7 +47,21 @@ const router = createBrowserRouter([
 
       {
         path: "users/:userId",
+        loader: ({ params }) => {
+          return fetch(
+            `https://jsonplaceholder.typicode.com/users/${params.userId}`,
+          );
+        },
         Component: UserDetails,
+      },
+      {
+        path: "posts/:postId",
+        loader: ({ params }) => {
+          return fetch(
+            `https://jsonplaceholder.typicode.com/posts/${params.postId}`,
+          );
+        },
+        Component: PostDetails,
       },
     ],
   },
